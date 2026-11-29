@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Forecast",
+  "description": "Predictive analytics and time-series forecasting workbench for modeling, backtesting, and scenario simulation on historical data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
